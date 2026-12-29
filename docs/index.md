@@ -35,6 +35,7 @@ AI agents, frameworks and autonomous workflows — the curated list
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Drag-and-drop LLM flows |
 | [Langfuse](https://github.com/langfuse/langfuse) | LLM observability & evals |
 | [AgentOps](https://github.com/AgentOps-AI/agentops) | Agent monitoring |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Local-first desktop workspace; a Commander coordinates specialist agents with project files, scoped memory and context. |
 
 ## 🧩 Agent-building blocks
 
@@ -54,6 +55,7 @@ AI agents, frameworks and autonomous workflows — the curated list
 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) | Full SWE-agent environment |
 | [Claude Computer Use](https://docs.anthropic.com/) | Screen-level control API |
 | [LaVague](https://github.com/lavague-ai/LaVague) | Web action automation |
+| [agent-qa](https://www.vostride.com/) | Web, Android and iOS QA with persistent memidex memory, validated self-improvement and recorded evidence. |
 
 ## 📊 Evaluation & Observability
 
